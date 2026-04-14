@@ -30,6 +30,8 @@ const MainTabs = () => {
         tabBarActiveTintColor: '#2563eb',
         tabBarInactiveTintColor: '#666',
         tabBarLabelStyle: styles.tabLabel,
+        tabBarAllowFontScaling: false,
+        tabBarShowIcon: true,
       }}
     >
       <Tab.Screen
@@ -37,7 +39,7 @@ const MainTabs = () => {
         component={HomeScreen}
         options={{
           tabBarLabel: 'Home',
-          tabBarIcon: ({ focused }) => <TabIcon icon="🏠" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="🏠" focused={focused} />,
         }}
       />
       <Tab.Screen
@@ -45,7 +47,7 @@ const MainTabs = () => {
         component={ExploreScreen}
         options={{
           tabBarLabel: 'Explore',
-          tabBarIcon: ({ focused }) => <TabIcon icon="🔍" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="🔍" focused={focused} />,
         }}
       />
       <Tab.Screen
@@ -53,7 +55,7 @@ const MainTabs = () => {
         component={PlacesScreen}
         options={{
           tabBarLabel: 'Places',
-          tabBarIcon: ({ focused }) => <TabIcon icon="📍" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="📍" focused={focused} />,
         }}
       />
       <Tab.Screen
@@ -61,7 +63,7 @@ const MainTabs = () => {
         component={HotelsScreen}
         options={{
           tabBarLabel: 'Hotels',
-          tabBarIcon: ({ focused }) => <TabIcon icon="🏨" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="🏨" focused={focused} />,
         }}
       />
       <Tab.Screen
@@ -69,7 +71,7 @@ const MainTabs = () => {
         component={RestaurantsScreen}
         options={{
           tabBarLabel: 'Food',
-          tabBarIcon: ({ focused }) => <TabIcon icon="🍽️" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="🍽️" focused={focused} />,
         }}
       />
       <Tab.Screen
@@ -77,7 +79,7 @@ const MainTabs = () => {
         component={TrainsScreen}
         options={{
           tabBarLabel: 'Trains',
-          tabBarIcon: ({ focused }) => <TabIcon icon="🚂" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="🚂" focused={focused} />,
         }}
       />
       <Tab.Screen
@@ -85,7 +87,7 @@ const MainTabs = () => {
         component={DirectionsScreen}
         options={{
           tabBarLabel: 'Map',
-          tabBarIcon: ({ focused }) => <TabIcon icon="🧭" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="🧭" focused={focused} />,
         }}
       />
       <Tab.Screen
@@ -93,7 +95,7 @@ const MainTabs = () => {
         component={TranslatorScreen}
         options={{
           tabBarLabel: 'Translate',
-          tabBarIcon: ({ focused }) => <TabIcon icon="🌐" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="🌐" focused={focused} />,
         }}
       />
       <Tab.Screen
@@ -101,7 +103,7 @@ const MainTabs = () => {
         component={CostSummaryScreen}
         options={{
           tabBarLabel: 'Cost',
-          tabBarIcon: ({ focused }) => <TabIcon icon="💰" focused={focused} />,
+          tabBarIcon: ({ focused }: { focused: boolean }) => <TabIcon icon="💰" focused={focused} />,
         }}
       />
     </Tab.Navigator>
